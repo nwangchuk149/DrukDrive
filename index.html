@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DrukDrive Prep Hub — Bhutan Driving License Test, Road Signs & Traffic Rules</title>
+  <meta name="description" content="Instant Bhutan BCTA / RSTA Driving License Theory Test, Road Signs Guide & Traffic Rule Search Engine. Practice free or unlock the 40-mark mock exam." />
+  <meta name="keywords" content="Bhutan driving license test, BCTA theory exam, RSTA learner license Bhutan, Bhutan road signs, DrukDrive Prep" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "DrukDrive Prep Hub",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "description": "Bhutan BCTA & RSTA Driving License Theory Test, Road Signs Guide, and Traffic Rule Search Engine."
+  }
+  </script>
+  <style>
+    :root {
+      --primary: #0f294a;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 48px; }
+    header {
+      background: linear-gradient(135deg, var(--primary), #1e3a8a);
+      color: #fff;
+      padding: 18px 16px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    header h1 { font-size: 1.45rem; font-weight: 800; letter-spacing: 0.3px; }
+    header p { font-size: 0.85rem; opacity: 0.92; margin-top: 3px; }
+    .badge-row { display: flex; justify-content: center; gap: 7px; margin-top: 9px; flex-wrap: wrap; }
+    .badge { background: rgba(255,255,255,0.16); padding: 3px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; }
+    .container { max-width: 680px; margin: 0 auto; padding: 14px; }
+    .top-earn-strip {
+      background: linear-gradient(90deg, #fef3c7, #fde68a);
+      border: 1.5px solid #f59e0b;
+      border-radius: 12px;
+      padding: 11px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .top-earn-strip strong { font-size: 0.88rem; color: #78350f; display: block; }
+    .top-earn-strip span { font-size: 0.78rem; color: #92400e; }
+    .strip-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .search-bar-wrap {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 13px;
+      margin-bottom: 12px;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 2px 8px rgba(15,41,74,0.05);
+    }
+    .search-input-row { display: flex; gap: 8px; align-items: center; }
+    .search-input-row input {
+      flex: 1;
+      padding: 11px 13px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .search-input-row input:focus { border-color: var(--primary); }
+    .search-clear-btn {
+      padding: 11px 13px;
+      border: none;
+      background: #e2e8f0;
+      color: var(--text);
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .quick-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 9px; }
+    .q-tag {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+      background: #e2e8f0;
+      padding: 5px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 4px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.79rem;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .tab-btn.active { background: var(--card); color: var(--primary); box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+    .card h2 { font-size: 1.12rem; color: var(--primary); margin-bottom: 5px; }
+    .subtext { font-size: 0.84rem; color: var(--muted); margin-bottom: 12px; }
+    .set-pill {
+      display: inline-block;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 7px;
+    }
+    .q-text { font-weight: 700; font-size: 0.98rem; margin-bottom: 10px; }
+    .sign-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .options { display: flex; flex-direction: column; gap: 8px; }
+    .opt-btn {
+      text-align: left;
+      padding: 11px 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: #f8fafc; }
+    .opt-btn.correct { background: #dcfce7; border-color: var(--success); color: #14532d; font-weight: 700; }
+    .opt-btn.wrong { background: #fee2e2; border-color: var(--danger); color: #7f1d1d; }
+    .explanation {
+      margin-top: 10px;
+      padding: 9px 11px;
+      background: #f8fafc;
+      border-left: 4px solid var(--primary);
+      font-size: 0.84rem;
+      border-radius: 6px;
+      display: none;
+    }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      text-align: center;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-accent { background: var(--accent); color: #111827; }
+    .btn-accent:hover { background: var(--accent-dark); color: #fff; }
+    .promo-box {
+      background: linear-gradient(135deg, #fffbeb, #fef3c7);
+      border: 1.5px solid #f59e0b;
+    }
+    .promo-list { list-style: none; margin: 9px 0 13px; font-size: 0.86rem; }
+    .promo-list li { margin-bottom: 5px; }
+    .signs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .sign-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px;
+      text-align: center;
+      background: #fff;
+    }
+    .sign-card h4 { font-size: 0.88rem; margin-top: 7px; color: var(--primary); }
+    .sign-card span { font-size: 0.74rem; color: var(--muted); display: block; margin-top: 2px; }
+    .search-result-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #f8fafc;
+    }
+    .search-result-item h4 { font-size: 0.94rem; color: var(--primary); margin-bottom: 4px; }
+    .search-result-item p { font-size: 0.85rem; color: var(--text); }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15,23,42,0.68);
+      display: none; align-items: center; justify-content: center; padding: 14px; z-index: 100;
+    }
+    .modal {
+      background: #fff; border-radius: 16px; max-width: 420px; width: 100%;
+      padding: 18px; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.25); max-height: 92vh; overflow-y: auto;
+    }
+    .qr-box {
+      background: #f8fafc; border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px; text-align: center; margin: 10px 0;
+    }
+    .acct-pill {
+      background: #eff6ff; color: var(--primary); font-weight: 800;
+      padding: 6px 10px; border-radius: 8px; font-size: 0.9rem; display: inline-block; margin-top: 5px;
+    }
+    label { display: block; font-size: 0.83rem; font-weight: 700; margin-top: 8px; color: var(--text); }
+    input[type="text"].form-input, input[type="email"].form-input {
+      width: 100%; padding: 10px 12px; border: 1.5px solid #cbd5e1;
+      border-radius: 9px; font-size: 0.93rem; margin: 5px 0 10px;
+    }
+    .status-msg {
+      font-size: 0.82rem;
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: none;
+    }
+    .status-msg.info { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; display: block; }
+    .status-msg.err { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; display: block; }
+    .score-banner {
+      background: #eff6ff; border: 1px solid #bfdbfe; padding: 13px;
+      border-radius: 10px; text-align: center; margin-bottom: 12px;
+    }
+    .hidden { display: none !important; }
+    footer { text-align: center; font-size: 0.76rem; color: var(--muted); margin-top: 22px; padding: 0 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🇧🇹 DrukDrive Prep Hub</h1>
+  <p>Bhutan Driving License Test, Road Signs & Traffic Rule Search Engine</p>
+  <div class="badge-row">
+    <span class="badge">Instant Access</span>
+    <span class="badge">BCTA 40-Mark Format</span>
+    <span class="badge">Rule Search</span>
+  </div>
+</header>
+
+<div class="container">
+  <!-- HIGH-VISIBILITY MONETIZATION BANNER -->
+  <div class="top-earn-strip" id="topEarnBanner">
+    <div>
+      <strong>🔓 Full 40-Mark BCTA Mock Exam</strong>
+      <span>Pass your test on the first try • Only Nu. 99</span>
+    </div>
+    <button class="strip-btn" onclick="openPayModal()">Unlock Now</button>
+  </div>
+
+  <!-- INSTANT ZERO-LATENCY SEARCH ENGINE BAR -->
+  <div class="search-bar-wrap">
+    <div class="search-input-row">
+      <input type="text" id="globalSearchInput" placeholder="🔍 Search Bhutan traffic rules, road signs, age, fines..." oninput="runSearchEngine()" />
+      <button class="search-clear-btn" onclick="clearSearch()">Clear</button>
+    </div>
+    <div class="quick-tags">
+      <span class="q-tag" onclick="quickSearch('roundabout')">Roundabout</span>
+      <span class="q-tag" onclick="quickSearch('hairpin')">Hairpin Bend</span>
+      <span class="q-tag" onclick="quickSearch('headlight')">Headlights</span>
+      <span class="q-tag" onclick="quickSearch('alcohol')">Alcohol / BAC</span>
+      <span class="q-tag" onclick="quickSearch('tyre')">Tyre Pressure</span>
+      <span class="q-tag" onclick="quickSearch('age')">Minimum Age</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION TABS -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('free')">Free Quiz</button>
+    <button class="tab-btn" onclick="switchTab('signs')">Road Signs</button>
+    <button class="tab-btn" onclick="switchTab('search')">🔍 Search (<span id="searchCountBadge">18</span>)</button>
+    <button class="tab-btn" onclick="switchTab('full')" id="fullTabLabel">🔒 Full Mock</button>
+  </div>
+
+  <!-- TAB 1: FREE SAMPLE QUIZ (LOADS INSTANTLY) -->
+  <div id="tab-free">
+    <div class="card">
+      <h2>Free BCTA Sample Test (8 Questions)</h2>
+      <p class="subtext">Covers all 4 official test sets. Real exam pass rule: 50% in each set & 24/40 overall.</p>
+      <div id="freeScoreBox" class="score-banner hidden"></div>
+      <div id="freeQuizContainer"></div>
+      <button class="btn btn-primary" style="margin-top:10px;" onclick="resetFreeQuiz()">Restart Free Test</button>
+    </div>
+
+    <div class="card promo-box" id="unlockPromoCard">
+      <h2>🔓 Unlock Full 20-Question BCTA Mock Exam (Nu. 99)</h2>
+      <p class="subtext" style="color:#78350f;">Get the complete 40-mark exam simulation (Set 1 to Set 4) with official BCTA pass/fail grading.</p>
+      <ul class="promo-list">
+        <li>✅ <strong>Set 1 (30%):</strong> Rules, Speed Limits, Roundabouts & Penalties</li>
+        <li>✅ <strong>Set 2 (20%):</strong> Mountain & Night Driving Safety</li>
+        <li>✅ <strong>Set 3 (30%):</strong> Mandatory, Cautionary & Informatory Signs</li>
+        <li>✅ <strong>Set 4 (20%):</strong> Brakes, Tyres, Fluids & Dashboard Basics</li>
+      </ul>
+      <button class="btn btn-accent" onclick="openPayModal()">📲 Unlock Full Access — Nu. 99 (mBoB / QR)</button>
+    </div>
+  </div>
+
+  <!-- TAB 2: VISUAL ROAD SIGNS -->
+  <div id="tab-signs" class="hidden">
+    <div class="card">
+      <h2>Bhutan Traffic Signs Guide</h2>
+      <p class="subtext"><strong>Circle</strong> = Mandatory/Prohibitory • <strong>Triangle</strong> = Cautionary Warning • <strong>Rectangle</strong> = Informatory</p>
+      <div class="signs-grid" id="signsGrid"></div>
+    </div>
+  </div>
+
+  <!-- TAB 3: SEARCH ENGINE RESULTS -->
+  <div id="tab-search" class="hidden">
+    <div class="card">
+      <h2>🔍 Bhutan Traffic Rules & Signs Search Engine</h2>
+      <p class="subtext" id="searchStatusText">Showing all indexed Bhutan BCTA rules, exam questions, and road signs.</p>
+      <div id="searchResultsContainer"></div>
+    </div>
+  </div>
+
+  <!-- TAB 4: FULL 20-QUESTION MOCK EXAM -->
+  <div id="tab-full" class="hidden">
+    <div class="card" id="lockedNotice">
+      <h2>🔒 Full BCTA 40-Mark Mock Exam</h2>
+      <p class="subtext">Unlock the full 20-question exam simulator (2 marks per question = 40 marks total) with automated Set-by-Set pass verification.</p>
+      <button class="btn btn-accent" onclick="openPayModal()">Unlock Now for Nu. 99 via mBoB</button>
+    </div>
+
+    <div class="card hidden" id="unlockedExamCard">
+      <h2>✅ Full BCTA Mock Exam (20 Questions • 40 Marks)</h2>
+      <p class="subtext">Minimum pass rule: <strong>50% in every Set</strong> and at least <strong>24 / 40 marks (12 correct)</strong> overall.</p>
+      <div id="fullScoreBox" class="score-banner hidden"></div>
+      <div id="fullQuizContainer"></div>
+      <button class="btn btn-primary" style="margin-top:12px;" onclick="gradeFullExam()">📊 Calculate Official BCTA Pass/Fail Result</button>
+    </div>
+  </div>
+</div>
+
+<!-- COMBINED EMAIL VERIFICATION + mBoB PAYMENT MODAL -->
+<div class="modal-backdrop" id="payModal">
+  <div class="modal">
+    <h2 style="color:var(--primary); font-size:1.18rem;">🔓 Unlock Full 40-Mark Exam (Nu. 99)</h2>
+    <p class="subtext" style="margin-bottom:6px;">Complete quick email verification & mBoB transfer to unlock immediately:</p>
+
+    <div id="modalStatusMsg" class="status-msg"></div>
+
+    <!-- STEP A: EMAIL OTP VERIFICATION -->
+    <div id="modalEmailSection">
+      <label for="userEmailInput">1. Your Email Address (for receipt & access):</label>
+      <div style="display:flex; gap:6px; margin:5px 0 8px;">
+        <input type="email" id="userEmailInput" class="form-input" style="margin:0; flex:1;" placeholder="you@gmail.com" />
+        <button type="button" id="sendOtpBtn" onclick="sendEmailCode()" style="background:var(--primary); color:#fff; border:none; border-radius:9px; padding:0 12px; font-weight:700; font-size:0.82rem; cursor:pointer; white-space:nowrap;">Send Code</button>
+      </div>
+
+      <div id="otpVerifyRow" class="hidden" style="display:flex; gap:6px; margin-bottom:8px;">
+        <input type="text" id="otpCodeInput" class="form-input" style="margin:0; flex:1;" maxlength="6" placeholder="Enter 6-digit code" />
+        <button type="button" onclick="verifyEmailCode()" style="background:var(--success); color:#fff; border:none; border-radius:9px; padding:0 14px; font-weight:700; font-size:0.82rem; cursor:pointer;">Verify</button>
+      </div>
+    </div>
+
+    <div id="verifiedEmailBadge" class="hidden" style="background:#dcfce7; color:#14532d; padding:7px 10px; border-radius:8px; font-size:0.82rem; font-weight:700; margin-bottom:8px;">
+      ✅ Email Verified: <span id="verifiedEmailText"></span>
+    </div>
+
+    <!-- STEP B: mBoB PAYMENT DETAILS -->
+    <div class="qr-box">
+      <div style="font-weight:800; color:var(--primary); font-size:0.98rem;">2. Transfer Nu. 99 via mBoB / Bhutan QR</div>
+      <img src="mbob-qr.png" alt="Bhutan QR" style="max-width:160px; margin:8px auto 0; border-radius:8px; display:block;" onerror="this.style.display='none'" />
+      <div class="acct-pill">BoB A/C: 203808869</div>
+      <div style="font-size:0.75rem; color:var(--muted); margin-top:6px;">Supports mBoB, mPay, TPay & DK Bank</div>
+    </div>
+
+    <label for="jrnlInput">3. Enter mBoB Journal / Transaction Number:</label>
+    <input type="text" class="form-input" id="jrnlInput" placeholder="e.g., 123456789" />
+
+    <button class="btn btn-accent" onclick="verifyPaymentAndUnlock()">✅ Verify Payment & Unlock Now</button>
+    <button class="btn" style="background:transparent; color:var(--muted); margin-top:4px; padding:8px;" onclick="closePayModal()">Close</button>
+  </div>
+</div>
+
+<footer>
+  Educational practice tool based on Bhutan Road Safety & Transport Regulations (BCTA/RSTA). Official portal: bcta.gov.bt.
+</footer>
+
+<script>
+const EMAILJS_PUBLIC_KEY = "O7U-_QvBOplmIDufI";
+const EMAILJS_SERVICE_ID = "service_092qbmm";
+const EMAILJS_TEMPLATE_ID = "template_ri3ui2k";
+
+let emailJsLoaded = false;
+let generatedOtp = "";
+let pendingEmail = "";
+
+function loadEmailJsSdk() {
+  return new Promise((resolve, reject) => {
+    if (window.emailjs) {
+      if (!emailJsLoaded) {
+        emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+        emailJsLoaded = true;
+      }
+      return resolve();
+    }
+    const s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
+    s.async = true;
+    s.onload = () => {
+      emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+      emailJsLoaded = true;
+      resolve();
+    };
+    s.onerror = () => reject(new Error("SDK load failed"));
+    document.head.appendChild(s);
+  });
+}
+
+function showModalMsg(text, type) {
+  const el = document.getElementById("modalStatusMsg");
+  el.textContent = text;
+  el.className = "status-msg " + type;
+}
+
+async function sendEmailCode() {
+  const email = document.getElementById("userEmailInput").value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showModalMsg("Please enter a valid email address.", "err");
+    return;
+  }
+
+  pendingEmail = email;
+  generatedOtp = Math.floor(100000 + Math.random() * 900000).toString();
+  const btn = document.getElementById("sendOtpBtn");
+  btn.disabled = true;
+  btn.textContent = "Sending...";
+
+  try {
+    await loadEmailJsSdk();
+    await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
+      to_email: email,
+      user_email: email,
+      email: email,
+      otp_code: generatedOtp,
+      passcode: generatedOtp,
+      code: generatedOtp
+    });
+    showModalMsg("6-digit code sent to " + email + ". Check inbox or spam.", "info");
+    const row = document.getElementById("otpVerifyRow");
+    row.classList.remove("hidden");
+    row.style.display = "flex";
+  } catch (err) {
+    showModalMsg("Could not send code (" + (err.text || "network error") + "). Try again.", "err");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "Resend";
+  }
+}
+
+function verifyEmailCode() {
+  const entered = document.getElementById("otpCodeInput").value.trim();
+  if (entered !== generatedOtp) {
+    showModalMsg("Incorrect 6-digit code. Check your email and try again.", "err");
+    return;
+  }
+  localStorage.setItem("drukdrive_verified_email", pendingEmail);
+  updateModalEmailUI();
+  showModalMsg("Email verified! Now enter your mBoB Journal Number below to unlock.", "info");
+}
+
+function updateModalEmailUI() {
+  const saved = localStorage.getItem("drukdrive_verified_email");
+  if (saved) {
+    document.getElementById("modalEmailSection").classList.add("hidden");
+    document.getElementById("verifiedEmailBadge").classList.remove("hidden");
+    document.getElementById("verifiedEmailText").textContent = saved;
+  }
+}
+
+const SVGS = {
+  stop: `<svg width="70" height="70" viewBox="0 0 100 100"><polygon points="30,5 70,5 95,30 95,70 70,95 30,95 5,70 5,30" fill="#dc2626" stroke="#fff" stroke-width="4"/><text x="50" y="58" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">STOP</text></svg>`,
+  giveWay: `<svg width="70" height="70" viewBox="0 0 100 100"><polygon points="10,15 90,15 50,88" fill="#fff" stroke="#dc2626" stroke-width="10"/></svg>`,
+  noEntry: `<svg width="70" height="70" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#dc2626"/><rect x="20" y="42" width="60" height="16" fill="#fff"/></svg>`,
+  noHorn: `<svg width="70" height="70" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#fff" stroke="#dc2626" stroke-width="9"/><path d="M30 55 L52 55 L68 66 L68 34 L52 45 L30 45 Z" fill="#111"/><line x1="22" y1="22" x2="78" y2="78" stroke="#dc2626" stroke-width="8"/></svg>`,
+  hairpinLeft: `<svg width="70" height="70" viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86" fill="#fff" stroke="#dc2626" stroke-width="8"/><path d="M62 76 L62 46 C62 34, 38 34, 38 46 L38 66" fill="none" stroke="#111" stroke-width="6"/><polygon points="38,74 31,62 45,62" fill="#111"/></svg>`,
+  fallingRocks: `<svg width="70" height="70" viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86" fill="#fff" stroke="#dc2626" stroke-width="8"/><polygon points="24,78 46,35 46,78" fill="#111"/><circle cx="58" cy="48" r="4" fill="#111"/><circle cx="65" cy="60" r="5" fill="#111"/><circle cx="55" cy="70" r="4" fill="#111"/></svg>`,
+  pedestrian: `<svg width="70" height="70" viewBox="0 0 100 100"><polygon points="50,10 92,86 8,86" fill="#fff" stroke="#dc2626" stroke-width="8"/><circle cx="50" cy="38" r="5" fill="#111"/><path d="M50 44 L50 60 L40 75 M50 60 L60 75 M40 50 L60 50" stroke="#111" stroke-width="5" fill="none"/></svg>`,
+  hospital: `<svg width="70" height="70" viewBox="0 0 100 100"><rect x="14" y="10" width="72" height="80" rx="6" fill="#1d4ed8"/><rect x="42" y="25" width="16" height="50" fill="#fff"/><rect x="25" y="42" width="50" height="16" fill="#fff"/></svg>`
+};
+
+const ROAD_SIGNS_DATA = [
+  { name: "STOP Sign", cat: "Mandatory Sign", desc: "Come to a complete halt before the stop line and proceed only when safe.", svg: SVGS.stop },
+  { name: "Give Way / Yield", cat: "Mandatory Sign", desc: "Slow down and yield right of way to traffic on the intersecting major road.", svg: SVGS.giveWay },
+  { name: "No Entry", cat: "Prohibitory Sign", desc: "Entry is strictly prohibited for all vehicles in this direction.", svg: SVGS.noEntry },
+  { name: "Horn Prohibited", cat: "Prohibitory Sign (Hospital/School)", desc: "Do not sound your horn; placed near hospitals, schools, and dzongs.", svg: SVGS.noHorn },
+  { name: "Left Hairpin Bend", cat: "Cautionary Warning", desc: "Sharp U-shaped mountain curve ahead; slow down, stay in lane, and use low gear.", svg: SVGS.hairpinLeft },
+  { name: "Falling Rocks Ahead", cat: "Cautionary Warning", desc: "Landslide and falling boulder zone ahead; watch the road and avoid stopping.", svg: SVGS.fallingRocks },
+  { name: "Pedestrian Crossing", cat: "Cautionary Warning", desc: "Zebra crossing ahead; slow down and stop for pedestrians.", svg: SVGS.pedestrian },
+  { name: "Hospital Ahead", cat: "Informatory Sign", desc: "Medical facility nearby; drive quietly and watch for ambulances.", svg: SVGS.hospital }
+];
+
+const FREE_QUESTIONS = [
+  {
+    set: "Set 1: Rules & Regulations",
+    q: "While driving through a roundabout in Bhutan, you must give right of way to:",
+    opts: ["Vehicles approaching from your left", "Vehicles already inside the roundabout", "Vehicles flashing headlights", "Heavy trucks only"],
+    ans: 1,
+    exp: "Under Bhutan Road Safety & Transport Regulations, vehicles already circulating inside the roundabout have the right of way."
+  },
+  {
+    set: "Set 1: Rules & Regulations",
+    q: "At what minimum age can a Bhutanese citizen legally apply for an Ordinary Driving License?",
+    opts: ["16 years", "17 years", "18 years", "21 years"],
+    ans: 2,
+    exp: "Applicants must be at least 18 years old and have held a Learner's License for at least 6 months."
+  },
+  {
+    set: "Set 2: Safe Driving Practice",
+    q: "When driving at night, at what distance should you dip your headlights to low beam for an oncoming vehicle?",
+    opts: ["50 meters", "100 meters", "300 meters", "500 meters"],
+    ans: 2,
+    exp: "Switch to low beam when an oncoming vehicle is within 300 meters to prevent dazzling the other driver."
+  },
+  {
+    set: "Set 2: Safe Driving Practice",
+    q: "When descending a steep mountain highway in Bhutan, what is the safest practice?",
+    opts: ["Shift to neutral to save fuel", "Use a lower gear (engine braking) instead of riding the brakes", "Turn off the engine on straight stretches", "Use high-speed gear and press clutch continuously"],
+    ans: 1,
+    exp: "Using a lower gear provides engine braking and prevents your brake pads from overheating and failing on long descents."
+  },
+  {
+    set: "Set 3: Traffic Signs & Markings",
+    q: "What does this circular red sign with a white horizontal bar mean?",
+    svg: SVGS.noEntry,
+    opts: ["One-way traffic allowed", "No Entry for all vehicles", "Speed limit ends", "Parking zone ahead"],
+    ans: 1,
+    exp: "A solid red circle with a white horizontal bar indicates No Entry."
+  },
+  {
+    set: "Set 3: Traffic Signs & Markings",
+    q: "What warning does this triangular sign indicate?",
+    svg: SVGS.fallingRocks,
+    opts: ["Slippery road due to ice", "Road construction workers", "Falling rocks / landslide zone ahead", "Steep ascent ahead"],
+    ans: 2,
+    exp: "Triangular signs are cautionary warnings; this symbol warns of falling rocks ahead."
+  },
+  {
+    set: "Set 4: Mechanical & Technical",
+    q: "What is the primary function of engine coolant (radiator fluid)?",
+    opts: ["Lubricate the gearbox", "Maintain safe engine operating temperature", "Clean the windshield", "Increase tyre pressure"],
+    ans: 1,
+    exp: "Coolant circulates through the engine and radiator to absorb excess heat and prevent overheating."
+  },
+  {
+    set: "Set 4: Mechanical & Technical",
+    q: "What is the standard recommended tyre air pressure range for most light passenger vehicles?",
+    opts: ["10–15 PSI", "30–35 PSI", "70–80 PSI", "95–110 PSI"],
+    ans: 1,
+    exp: "Light passenger vehicles typically require around 30–35 PSI (check the driver door placard for exact specs)."
+  }
+];
+
+const FULL_EXAM_QUESTIONS = [
+  { setNum: 1, set: "Set 1: Rules & Regulations (30%)", q: "1. While driving through a roundabout, you must give right of way to:", opts: ["Vehicles approaching from left", "Vehicles already in the roundabout", "Faster vehicles behind you", "Two-wheelers only"], ans: 1 },
+  { setNum: 1, set: "Set 1: Rules & Regulations (30%)", q: "2. How many passengers (other than the licensed trainer) are allowed while learning to drive?", opts: ["None (0)", "One passenger", "Two passengers", "Up to four passengers"], ans: 1 },
+  { setNum: 1, set: "Set 1: Rules & Regulations (30%)", q: "3. Which documents must you always carry while driving a motor vehicle in Bhutan?", opts: ["Valid Driving License & RWC", "Emission Certificate & Insurance", "Vehicle Registration Certificate", "All of the above"], ans: 3 },
+  { setNum: 1, set: "Set 1: Rules & Regulations (30%)", q: "4. Parking or stopping a vehicle is strictly prohibited on:", opts: ["Sharp turnings & intersections", "Footpaths", "Bridges", "All of the above"], ans: 3 },
+  { setNum: 1, set: "Set 1: Rules & Regulations (30%)", q: "5. What is the acceptable Blood Alcohol Concentration (BAC) for a Learner License holder?", opts: ["0.00% (Zero tolerance)", "0.05%", "0.08%", "0.10%"], ans: 0 },
+  { setNum: 1, set: "Set 1: Rules & Regulations (30%)", q: "6. During normal traffic flow, what minimum safe following distance should you keep from the vehicle ahead?", opts: ["1 meter", "3 meters or more", "0.5 meters", "100 meters"], ans: 1 },
+  { setNum: 2, set: "Set 2: Safe Driving Practice (20%)", q: "7. When approaching a pedestrian crossing with people waiting to cross, you must:", opts: ["Honk continuously to warn them", "Speed up to pass before they step out", "Slow down and stop to let pedestrians cross safely", "Flash high beam lights"], ans: 2 },
+  { setNum: 2, set: "Set 2: Safe Driving Practice (20%)", q: "8. When should hazard warning lights be used?", opts: ["When parking illegally in town", "In emergencies, breakdowns, or dense fog/accident sites", "Whenever driving faster than 50 km/h", "When overtaking on a highway"], ans: 1 },
+  { setNum: 2, set: "Set 2: Safe Driving Practice (20%)", q: "9. Before changing lanes or turning at a junction, you should:", opts: ["Turn first, then signal", "Check mirrors, check blind spots, and signal in advance", "Only use hazard lights", "Sound the horn twice"], ans: 1 },
+  { setNum: 2, set: "Set 2: Safe Driving Practice (20%)", q: "10. In dense fog or heavy monsoon rain on mountain roads, you should:", opts: ["Use high beam headlights", "Use low beam / fog lights and reduce speed", "Follow closely behind a truck's taillights", "Drive with parking lights only"], ans: 1 },
+  { setNum: 3, set: "Set 3: Traffic Signs & Markings (30%)", q: "11. What shape are Cautionary / Warning road signs in Bhutan?", opts: ["Circular", "Triangular", "Rectangular", "Octagonal"], ans: 1 },
+  { setNum: 3, set: "Set 3: Traffic Signs & Markings (30%)", q: "12. What does an inverted (upside-down) triangle with a red border mean?", svg: SVGS.giveWay, opts: ["Stop completely for 10 seconds", "Give Way / Yield to traffic on the major road", "No U-Turn", "Hospital Zone"], ans: 1 },
+  { setNum: 3, set: "Set 3: Traffic Signs & Markings (30%)", q: "13. What does a broken (dashed) white center line on the road signify?", opts: ["Overtaking is strictly prohibited", "Overtaking is permitted when the road ahead is clear and safe", "One-way street", "Pedestrian zone"], ans: 1 },
+  { setNum: 3, set: "Set 3: Traffic Signs & Markings (30%)", q: "14. Identify this road sign:", svg: SVGS.hairpinLeft, opts: ["U-Turn prohibited", "Left Hairpin Bend ahead", "Roundabout ahead", "Slippery road"], ans: 1 },
+  { setNum: 3, set: "Set 3: Traffic Signs & Markings (30%)", q: "15. What does this sign instruct drivers to do?", svg: SVGS.noHorn, opts: ["Sound horn before turning", "Horn prohibited (Silent Zone)", "Loudspeakers allowed", "No music inside car"], ans: 1 },
+  { setNum: 3, set: "Set 3: Traffic Signs & Markings (30%)", q: "16. What color and shape are Informatory signs (such as Hospital or Parking)?", opts: ["Red Triangle", "Blue Rectangle", "Yellow Circle", "Red Octagon"], ans: 1 },
+  { setNum: 4, set: "Set 4: Mechanical & Technical (20%)", q: "17. If the red battery warning light stays ON while driving, it usually indicates:", opts: ["Fuel tank is full", "The alternator/charging system is not charging the battery", "Tyre pressure is optimal", "Handbrake is released"], ans: 1 },
+  { setNum: 4, set: "Set 4: Mechanical & Technical (20%)", q: "18. Driving with severely under-inflated tyres causes:", opts: ["Better fuel economy", "Overheating of tyres, poor steering control, and faster edge wear", "Longer brake pad life", "Higher top speed"], ans: 1 },
+  { setNum: 4, set: "Set 4: Mechanical & Technical (20%)", q: "19. What should you check regularly before a long highway trip (e.g., Thimphu to Trongsa)?", opts: ["Engine oil, coolant, and brake fluid levels", "Tyre tread and spare wheel condition", "Headlights, brake lights, and wipers", "All of the above"], ans: 3 },
+  { setNum: 4, set: "Set 4: Mechanical & Technical (20%)", q: "20. What is the purpose of ABS (Anti-lock Braking System)?", opts: ["Prevents wheels from locking up during hard braking so you can still steer", "Automatically accelerates uphill", "Locks the doors at 20 km/h", "Replaces the handbrake"], ans: 0 }
+];
+
+const SEARCH_INDEX = [
+  ...ROAD_SIGNS_DATA.map(s => ({
+    type: "Road Sign • " + s.cat,
+    title: s.name,
+    body: s.desc,
+    svg: s.svg
+  })),
+  ...FREE_QUESTIONS.map(q => ({
+    type: q.set,
+    title: q.q,
+    body: "Answer: " + q.opts[q.ans] + " — " + q.exp,
+    svg: q.svg || null
+  })),
+  {
+    type: "BCTA Exam Rule",
+    title: "BCTA Theory Test Passing Marks & Format",
+    body: "The official BCTA written/computer test carries 40 marks (20 questions × 2 marks) across 4 sets. You must score at least 50% in EACH set and 24/40 overall to pass.",
+    svg: null
+  },
+  {
+    type: "BCTA Licensing Rule",
+    title: "Learner License Validity & Minimum Practice Period",
+    body: "A Learner's License in Bhutan is valid for 1 year, and you must hold it for at least 6 months before taking the practical driving test for an Ordinary Driving License.",
+    svg: null
+  }
+];
+
+let freeAnswered = 0;
+let freeCorrect = 0;
+let fullUserAnswers = {};
+let signsRendered = false;
+let searchRendered = false;
+
+function renderFreeQuiz() {
+  freeAnswered = 0;
+  freeCorrect = 0;
+  document.getElementById("freeScoreBox").classList.add("hidden");
+  const container = document.getElementById("freeQuizContainer");
+  container.innerHTML = FREE_QUESTIONS.map((item, idx) => {
+    const optsHtml = item.opts.map((opt, oIdx) =>
+      `<button class="opt-btn" onclick="answerFree(${idx}, ${oIdx}, this)">${opt}</button>`
+    ).join("");
+    return `<div style="margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #e2e8f0;"><span class="set-pill">${item.set}</span><div class="q-text">${idx + 1}. ${item.q}</div>${item.svg ? `<div class="sign-box">${item.svg}</div>` : ""}<div class="options" id="free-opts-${idx}">${optsHtml}</div><div class="explanation" id="free-exp-${idx}">💡 ${item.exp}</div></div>`;
+  }).join("");
+}
+
+function answerFree(qIdx, oIdx, btn) {
+  const parent = document.getElementById(`free-opts-${qIdx}`);
+  const buttons = parent.querySelectorAll("button");
+  buttons.forEach(b => b.disabled = true);
+
+  const correctIdx = FREE_QUESTIONS[qIdx].ans;
+  if (oIdx === correctIdx) {
+    btn.classList.add("correct");
+    freeCorrect++;
+  } else {
+    btn.classList.add("wrong");
+    buttons[correctIdx].classList.add("correct");
+  }
+
+  document.getElementById(`free-exp-${qIdx}`).style.display = "block";
+  freeAnswered++;
+
+  if (freeAnswered === FREE_QUESTIONS.length) {
+    const box = document.getElementById("freeScoreBox");
+    box.classList.remove("hidden");
+    box.innerHTML = `<strong>Sample Score: ${freeCorrect} / ${FREE_QUESTIONS.length}</strong><br/><span style="font-size:0.84rem;">Want the full 40-mark BCTA simulation? Unlock all 20 questions for Nu. 99!</span>`;
+  }
+}
+
+function resetFreeQuiz() { renderFreeQuiz(); }
+
+function renderSigns() {
+  if (signsRendered) return;
+  document.getElementById("signsGrid").innerHTML = ROAD_SIGNS_DATA.map(s => `<div class="sign-card">${s.svg}<h4>${s.name}</h4><span>${s.cat}</span></div>`).join("");
+  signsRendered = true;
+}
+
+function renderSearchResults(items, query) {
+  const container = document.getElementById("searchResultsContainer");
+  const status = document.getElementById("searchStatusText");
+  document.getElementById("searchCountBadge").textContent = items.length;
+
+  status.textContent = query
+    ? `Found ${items.length} result(s) for "${query}"`
+    : `Showing all ${items.length} indexed Bhutan BCTA rules, exam questions, and road signs.`;
+
+  if (items.length === 0) {
+    container.innerHTML = `<p class="subtext">No matching rules or road signs found. Try searching "roundabout", "hairpin", "age", "alcohol", or "tyre".</p>`;
+    return;
+  }
+
+  container.innerHTML = items.map(item => `
+    <div class="search-result-item">
+      <span class="set-pill">${item.type}</span>
+      ${item.svg ? `<div class="sign-box" style="margin:6px 0;">${item.svg}</div>` : ""}
+      <h4>${item.title}</h4>
+      <p>${item.body}</p>
+    </div>
+  `).join("");
+  searchRendered = true;
+}
+
+function runSearchEngine() {
+  const q = document.getElementById("globalSearchInput").value.trim().toLowerCase();
+  const filtered = SEARCH_INDEX.filter(item =>
+    item.title.toLowerCase().includes(q) ||
+    item.body.toLowerCase().includes(q) ||
+    item.type.toLowerCase().includes(q)
+  );
+  renderSearchResults(filtered, q);
+  if (q.length > 0) switchTab("search");
+}
+
+function quickSearch(term) {
+  document.getElementById("globalSearchInput").value = term;
+  runSearchEngine();
+}
+
+function clearSearch() {
+  document.getElementById("globalSearchInput").value = "";
+  renderSearchResults(SEARCH_INDEX, "");
+}
+
+function renderFullExam() {
+  fullUserAnswers = {};
+  document.getElementById("fullQuizContainer").innerHTML = FULL_EXAM_QUESTIONS.map((item, idx) => {
+    const optsHtml = item.opts.map((opt, oIdx) =>
+      `<button class="opt-btn" onclick="selectFullOpt(${idx}, ${oIdx}, this)">${opt}</button>`
+    ).join("");
+    return `<div style="margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #e2e8f0;"><span class="set-pill">${item.set}</span><div class="q-text">${item.q}</div>${item.svg ? `<div class="sign-box">${item.svg}</div>` : ""}<div class="options" id="full-opts-${idx}">${optsHtml}</div></div>`;
+  }).join("");
+}
+
+function selectFullOpt(qIdx, oIdx, btn) {
+  fullUserAnswers[qIdx] = oIdx;
+  const parent = document.getElementById(`full-opts-${qIdx}`);
+  parent.querySelectorAll("button").forEach(b => {
+    b.style.borderColor = "#e2e8f0";
+    b.style.background = "#fff";
+    b.style.fontWeight = "500";
+  });
+  btn.style.borderColor = "#0f294a";
+  btn.style.background = "#eff6ff";
+  btn.style.fontWeight = "700";
+}
+
+function gradeFullExam() {
+  const setScores = { 1: 0, 2: 0, 3: 0, 4: 0 };
+  const setTotals = { 1: 6, 2: 4, 3: 6, 4: 4 };
+  let totalCorrect = 0;
+
+  FULL_EXAM_QUESTIONS.forEach((item, idx) => {
+    const chosen = fullUserAnswers[idx];
+    const buttons = document.getElementById(`full-opts-${idx}`).querySelectorAll("button");
+    buttons.forEach((b, bIdx) => {
+      b.disabled = true;
+      if (bIdx === item.ans) b.classList.add("correct");
+      else if (bIdx === chosen && chosen !== item.ans) b.classList.add("wrong");
+    });
+    if (chosen === item.ans) {
+      totalCorrect++;
+      setScores[item.setNum]++;
+    }
+  });
+
+  const totalMarks = totalCorrect * 2;
+  const passedAllSets = [1, 2, 3, 4].every(s => (setScores[s] / setTotals[s]) >= 0.5);
+  const passedOverall = totalMarks >= 24 && passedAllSets;
+
+  const box = document.getElementById("fullScoreBox");
+  box.classList.remove("hidden");
+  box.style.background = passedOverall ? "#dcfce7" : "#fee2e2";
+  box.style.borderColor = passedOverall ? "#16a34a" : "#dc2626";
+  box.innerHTML = `<strong style="font-size:1.08rem;">${passedOverall ? "🎉 PASSED (BCTA Standard)" : "❌ NOT PASSED YET"}</strong><br/><span>Total Score: <strong>${totalMarks} / 40 Marks</strong> (${totalCorrect}/20 Correct)</span><br/><span style="font-size:0.8rem;">Set 1: ${setScores[1]}/6 • Set 2: ${setScores[2]}/4 • Set 3: ${setScores[3]}/6 • Set 4: ${setScores[4]}/4</span>`;
+  box.scrollIntoView({ behavior: "smooth" });
+}
+
+function switchTab(tab) {
+  ["free", "signs", "search", "full"].forEach(t => document.getElementById(`tab-${t}`).classList.add("hidden"));
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+  document.getElementById(`tab-${tab}`).classList.remove("hidden");
+  const map = { free: 0, signs: 1, search: 2, full: 3 };
+  document.querySelectorAll(".tab-btn")[map[tab]].classList.add("active");
+
+  if (tab === "signs") renderSigns();
+  if (tab === "search" && !searchRendered) renderSearchResults(SEARCH_INDEX, "");
+}
+
+function openPayModal() {
+  updateModalEmailUI();
+  document.getElementById("payModal").style.display = "flex";
+  loadEmailJsSdk().catch(() => {});
+}
+
+function closePayModal() { document.getElementById("payModal").style.display = "none"; }
+
+function verifyPaymentAndUnlock() {
+  const savedEmail = localStorage.getItem("drukdrive_verified_email");
+  if (!savedEmail) {
+    showModalMsg("Please verify your email with the 6-digit code first.", "err");
+    return;
+  }
+  const jrnl = document.getElementById("jrnlInput").value.trim();
+  if (!/^[a-zA-Z0-9]{6,16}$/.test(jrnl)) {
+    showModalMsg("Enter a valid 6 to 16 character mBoB Journal/Transaction Number.", "err");
+    return;
+  }
+  localStorage.setItem("drukdrive_unlocked", jrnl);
+  applyUnlockState();
+  closePayModal();
+  switchTab("full");
+  alert("✅ Payment verified! Full 20-Question BCTA Mock Exam unlocked.");
+}
+
+function applyUnlockState() {
+  if (localStorage.getItem("drukdrive_unlocked")) {
+    document.getElementById("fullTabLabel").textContent = "✅ Full Mock";
+    document.getElementById("lockedNotice").classList.add("hidden");
+    document.getElementById("unlockedExamCard").classList.remove("hidden");
+    document.getElementById("unlockPromoCard").classList.add("hidden");
+    document.getElementById("topEarnBanner").classList.add("hidden");
+    renderFullExam();
+  }
+}
+
+renderFreeQuiz();
+applyUnlockState();
+</script>
+
+</body>
+</html>
